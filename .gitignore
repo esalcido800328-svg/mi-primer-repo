@@ -1,0 +1,25 @@
+# Archivos de configuración con secretos
+.env
+.env.local
+*.env
+
+# Logs
+*.log
+logs/
+
+# Dependencias
+node_modules/
+vendor/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+
+# Archivos temporales
+*.tmp
+*.bak
